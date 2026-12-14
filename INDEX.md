@@ -12,6 +12,7 @@
 
 ## chicken
 
+- [Chili-Garlic Broth Bowls](chicken/Chili-Garlic%20Broth%20Bowls.md)
 - [Lemonade Chicken](chicken/LemonadeChicken.md)
 
 ## fish
