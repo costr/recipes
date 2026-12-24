@@ -63,6 +63,7 @@
 
 - [Grilled Flank Steak Marinade](steak/Grilled%20Flank%20Steak%20Marinade.md)
 - [Prime Rib](steak/PrimeRib.md)
+- [Prime Rib Reverse Sear](steak/Prime%20Rib%20Reverse%20Sear.md)
 
 ## tips
 
